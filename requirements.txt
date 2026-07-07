@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+langgraph
+langchain
+langchain-anthropic
+anthropic
+sqlalchemy
+pymysql
+pydantic
+pydantic-settings
+python-dotenv
+httpx

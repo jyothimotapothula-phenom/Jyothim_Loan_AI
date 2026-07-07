@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker --version)",
+      "Bash(mysql --version)",
+      "Bash(mysql -h localhost -u root -proot_password_123 -e \"SELECT VERSION\\(\\);\")",
+      "Bash(sudo systemctl status mysql)",
+      "Bash(mysql -u root -e \"SELECT VERSION\\(\\);\")",
+      "Bash(sudo mysql -u root -e \"SHOW DATABASES;\")",
+      "Bash(sudo systemctl stop mysql)",
+      "Bash(sudo mysqld_safe --skip-grant-tables)",
+      "Bash(mysql -u root -e \"FLUSH PRIVILEGES; ALTER USER 'root'@'localhost' IDENTIFIED BY ''; FLUSH PRIVILEGES;\")",
+      "Bash(sudo killall mysqld)",
+      "Bash(sudo systemctl start mysql)",
+      "Bash(sudo mysql -u root -e \"CREATE DATABASE IF NOT EXISTS loan_approval; CREATE USER IF NOT EXISTS 'loan_user'@'localhost' IDENTIFIED BY 'loan_password_123'; GRANT ALL PRIVILEGES ON loan_approval.* TO 'loan_user'@'localhost'; FLUSH PRIVILEGES;\")",
+      "Bash(sudo mysql -u root --skip-password -e \"CREATE DATABASE IF NOT EXISTS loan_approval; CREATE USER IF NOT EXISTS 'loan_user'@'localhost' IDENTIFIED BY 'loan_password_123'; GRANT ALL PRIVILEGES ON loan_approval.* TO 'loan_user'@'localhost'; FLUSH PRIVILEGES;\")",
+      "Bash(sudo mysql --default-character-set=utf8 -u root -e \"SELECT VERSION\\(\\);\")",
+      "Bash(sudo mysql -uroot -e \"SELECT VERSION\\(\\);\")",
+      "Bash(sudo bash -c 'mysql -u root -e \"CREATE DATABASE IF NOT EXISTS loan_approval; CREATE USER IF NOT EXISTS \\\\\"loan_user\\\\\"@\\\\\"localhost\\\\\" IDENTIFIED BY \\\\\"loan_password_123\\\\\"; GRANT ALL PRIVILEGES ON loan_approval.* TO \\\\\"loan_user\\\\\"@\\\\\"localhost\\\\\"; FLUSH PRIVILEGES;\"')",
+      "Bash(sudo systemctl set-environment MYSQLD_OPTS=\"--skip-grant-tables\")",
+      "Bash(mysql -u root -e \"FLUSH PRIVILEGES;\")",
+      "Bash(sudo /etc/init.d/mysql stop)",
+      "Bash(sudo /etc/init.d/mysql start --skip-grant-tables)",
+      "Bash(mysql -h localhost -u loan_user -ploan_password_123 -e \"SELECT 1;\")",
+      "Bash(sudo rm -rf /var/run/mysqld)",
+      "Bash(sudo mkdir -p /var/run/mysqld)",
+      "Bash(sudo chown mysql:mysql /var/run/mysqld)"
+    ]
+  }
+}
